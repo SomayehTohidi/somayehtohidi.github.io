@@ -163,6 +163,9 @@ a { color: var(--accent); }
 .ttitle { font-weight: 700; }
 .tmeta { font-weight: 400; color: var(--muted); }
 .tmeta a { color: var(--accent); }
+.talk-abstract { margin-top: 6px; }
+.talk-abstract summary { cursor: pointer; font-size: 13px; color: var(--accent); }
+.talk-abstract .abstract { margin-top: 6px; }
 .tag {
   display: inline-block;
   font-size: 11px;
